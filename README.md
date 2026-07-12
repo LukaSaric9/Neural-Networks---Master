@@ -15,7 +15,7 @@ The workflow includes:
 
 ## Project Structure
 
-- `data/` - source datasets (`Fake.csv`, `True.csv`)
+- `data/` - source datasets (`Fake.csv`, `True.csv`) - Not on github because of dataset size
 - `notebooks/` - analysis and model notebooks
 - `requirements.txt` - Python dependencies for local development
 
